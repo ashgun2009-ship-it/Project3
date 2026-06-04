@@ -1,7 +1,12 @@
+locals {
+  bucket_name = "cmtr-o3e0v1ec-bucket-1780573696"
+  project_id  = "cmtr-o3e0v1ec"
+}
+
 resource "aws_s3_bucket" "bucket" {
-  bucket = var.bucket_name
+  bucket = local.bucket_name
 
   tags = {
-    Project = var.project_id
+    Project = local.project_id
   }
 }

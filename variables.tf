@@ -1,9 +1,5 @@
-variable "bucket_name" {
-  description = "Name of the S3 bucket"
+variable "aws_region" {
+  description = "AWS region"
   type        = string
-}
-
-variable "project_id" {
-  description = "Project identifier tag"
-  type        = string
+  default     = "eu-west-1"
 }
